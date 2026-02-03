@@ -1,0 +1,14 @@
+Patch preview: Replace :root block and update button, navbar, service-item, testimonial dot, footer social styles to enhance blue theme.
+
+Changes:
+- Add extra CSS variables (--primary-600, --primary-700, --primary-50, --primary-rgb, --bg, --muted, --card-bg)
+- Improve .btn.btn-primary gradient, shadow and hover
+- Add .btn.btn-light styling
+- Adjust navbar link hover color to --primary-600
+- Tweak header carousel nav background and hover border
+- Use primary-50 for section-title backgrounds
+- Improve .service-item (rounded card, shadow, hover effect)
+- Adjust testimonial dot active color
+- Make footer social buttons circular and add hover background
+
+(This is a local patch description file for traceability.)
